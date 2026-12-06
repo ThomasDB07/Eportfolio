@@ -379,6 +379,7 @@ MODAL
   display: flex;
   align-items: center;
   justify-content: center;
+  z-index: -1;
 }
 
 .modal__overlay--loading {
@@ -393,6 +394,11 @@ MODAL
   font-weight: 700;
   text-align: center;
   padding: 28px;
+  z-index: -1;
+}
+
+.modal__overlay--visible {
+  z-index: 1;
 }
 
 .fa-spinner {
