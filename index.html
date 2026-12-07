@@ -39,7 +39,7 @@
           link__hover-effect--black
           ">Projects</a>
         </li>
-        <li class="nav__link">
+        <li class="nav__link" onclick="toggleModal()">
           <a href="#" class="
           nav__link--anchor
           link__hover-effect
@@ -62,7 +62,7 @@
         <p class="header__para">
           I'm a <b class="orange">Frontend Software Engineer</b> who is passionate about turning ideas into responsive, visually engaging, and user-friendly web applications.
           <br>
-          Here's a little more <b class="orange">about me</b>.
+          Here's a little more <b class="orange click" onclick="toggleModal()">about me</b>.
         </p>
         <div class="social__list">
           <a href="https://google.com" target="_blank" class="social__link click">
@@ -75,7 +75,7 @@
         </div>
       </div>
     </header>
-    <button class="mail__btn click">
+    <button class="mail__btn click" onclick="toggleModal()">
       <i class="fas fa-envelope"></i>
     </button>
     <a href="#projects" class="scroll">
@@ -106,6 +106,7 @@
           </div>
         </div>
       <div class="modal__half modal__contact">
+        <i class="fas fa-times modal__exit click" onclick="toggleModal()"></i>
         <h3 class="modal__title modal__title--contact">Let's talk!</h3>
         <h4 class="modal__sub-title modal__sub-title--contact">I'm excited to connect with teams and explore new opportunities.</h4>
         <form id="contact__form" onsubmit="contact(event)">
@@ -130,7 +131,6 @@
           Thanks for reaching out. Looking forward to chatting with you soon!
         </div>
       </div>
-      <i class="fas fa-times modal__exit click"></i>
     </div>
   </section>
   <section id="projects">
